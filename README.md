@@ -1,5 +1,7 @@
 # pjrt-cpu-binaries
 
+[![Sponsor GoMLX](https://img.shields.io/badge/Sponsor-GoMLX-pink?logo=github&style=round-square)](https://github.com/sponsors/gomlx)
+
 [XLA](https://openxla.org/) build actions for PJRT CPU and binary releases.
 
 These are maintained for [**GoMLX**](https://github.com/gomlx/gomlx) and [go-xla](https://github.com/gomlx/go-xla), but
